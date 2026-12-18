@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/naiwa.jpg" alt="奶蛙" width="240" />
+  <img src="./naiwa.jpg" alt="奶蛙" width="210" />
 </p>
 <p align="center">
   <sub><i>「在看代码了，别催。」</i></sub>
