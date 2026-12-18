@@ -18,7 +18,7 @@
       </p>
     </td>
     <td width="36%" align="center" valign="middle">
-      <img src="./assets/naiwa.jpg" alt="奶蛙" width="210" />
+      <img src="./naiwa.jpg" alt="奶蛙" width="210" />
       <br />
       <sub><i>「在看代码了，别催。」</i></sub>
     </td>
