@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./naiwa-banner-shatter.gif" alt="奶蛙全局 Shatter Wipe 横幅" width="100%" />
+  <img src="./naiwa-pixelfx-banner.gif" alt="奶蛙全局 Shatter Wipe 横幅" width="100%" />
 </p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JaeYann/JaeYann/output/github-contribution-grid-snake-dark.svg">
