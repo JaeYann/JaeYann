@@ -1,7 +1,7 @@
 <img align="right" src="./naiwa-eyes.gif" alt="奶蛙" width="180" />
 
 
-这里是我的代码仓库，右边这只奶蛙正在帮我盯着代码：
+![这里是我的代码仓库，右边这只奶蛙正在帮我盯着代码：](./text-fx.svg)
 
 
 
