@@ -1,4 +1,4 @@
-<img align="right" src="./assets/naiwa-eyes.gif" alt="奶蛙" width="180" />
+<img align="right" src="./naiwa-eyes.gif" alt="奶蛙" width="180" />
 
 ### 👋 Hi there, 欢迎来到我的 GitHub
 
